@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-10T08:33:53.896053+00:00",
+  "updated_at": "2026-12-11T01:58:34.867903+00:00",
   "sources": [
     {
       "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "success",
-      "item_count": 39,
-      "fetched_at": "2026-12-10T08:33:47.372706+00:00",
+      "item_count": 36,
+      "fetched_at": "2026-12-11T01:58:34.863881+00:00",
       "route": "rss",
       "route_errors": []
     },
     {
       "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "status": "success",
-      "item_count": 70,
-      "fetched_at": "2026-12-10T08:33:46.616840+00:00",
+      "item_count": 79,
+      "fetched_at": "2026-12-11T01:58:34.170199+00:00",
       "route": "rss",
       "route_errors": []
     },
     {
       "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "status": "success",
-      "item_count": 72,
-      "fetched_at": "2026-12-10T08:33:46.453813+00:00",
+      "item_count": 67,
+      "fetched_at": "2026-12-11T01:58:33.925452+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -29,7 +29,7 @@
       "source_url": "https://t.me/s/fabrizioromanotg",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-10T08:33:47.009462+00:00",
+      "fetched_at": "2026-12-11T01:58:34.589212+00:00",
       "route": "telegram-public-preview",
       "route_errors": []
     },
@@ -37,15 +37,15 @@
       "source_url": "https://www.espn.com/espn/rss/nba/news",
       "status": "success",
       "item_count": 6,
-      "fetched_at": "2026-12-10T08:33:46.462072+00:00",
+      "fetched_at": "2026-12-11T01:58:33.986960+00:00",
       "route": "espn-public-api",
       "route_errors": []
     },
     {
       "source_url": "https://www.espn.com/espn/rss/news",
       "status": "success",
-      "item_count": 17,
-      "fetched_at": "2026-12-10T08:33:46.685173+00:00",
+      "item_count": 18,
+      "fetched_at": "2026-12-11T01:58:34.297856+00:00",
       "route": "espn-public-api",
       "route_errors": []
     },
@@ -53,7 +53,7 @@
       "source_url": "https://www.ftchinese.com/rss/feed",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-10T08:33:47.275346+00:00",
+      "fetched_at": "2026-12-11T01:58:34.867721+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -61,7 +61,7 @@
       "source_url": "https://www.theguardian.com/business/rss",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-10T08:33:47.321422+00:00",
+      "fetched_at": "2026-12-11T01:58:34.748121+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -69,7 +69,7 @@
       "source_url": "https://www.theguardian.com/football/premierleague/rss",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-10T08:33:46.526829+00:00",
+      "fetched_at": "2026-12-11T01:58:34.044268+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -77,7 +77,7 @@
       "source_url": "https://www.theguardian.com/football/realmadrid/rss",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-10T08:33:46.889784+00:00",
+      "fetched_at": "2026-12-11T01:58:34.188421+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -85,21 +85,25 @@
       "source_url": "https://www.theguardian.com/world/rss",
       "status": "success",
       "item_count": 45,
-      "fetched_at": "2026-12-10T08:33:47.422904+00:00",
+      "fetched_at": "2026-12-11T01:58:34.833937+00:00",
       "route": "rss",
       "route_errors": []
     },
     {
       "source_url": "https://x.com/elonmusk",
-      "status": "failed",
-      "error": "免费 X 来源暂时不可用，已保存的动态不受影响，可稍后重试",
-      "retained_previous": true
+      "status": "success",
+      "item_count": 100,
+      "fetched_at": "2026-12-11T01:58:34.678882+00:00",
+      "route": "x-public-page",
+      "route_errors": []
     },
     {
       "source_url": "https://x.com/thsottiaux",
-      "status": "failed",
-      "error": "免费 X 来源暂时不可用，已保存的动态不受影响，可稍后重试",
-      "retained_previous": true
+      "status": "success",
+      "item_count": 99,
+      "fetched_at": "2026-12-11T01:58:34.790533+00:00",
+      "route": "x-public-page",
+      "route_errors": []
     }
   ]
 }
