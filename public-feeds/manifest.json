@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-30T22:26:13.773041+00:00",
+  "updated_at": "2026-12-31T03:01:17.218307+00:00",
   "sources": [
     {
       "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "success",
       "item_count": 27,
-      "fetched_at": "2026-12-30T22:26:11.443583+00:00",
+      "fetched_at": "2026-12-31T03:01:14.211593+00:00",
       "route": "rss",
       "route_errors": []
     },
     {
       "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "status": "success",
-      "item_count": 61,
-      "fetched_at": "2026-12-30T22:26:10.038721+00:00",
+      "item_count": 70,
+      "fetched_at": "2026-12-31T03:01:13.247088+00:00",
       "route": "rss",
       "route_errors": []
     },
     {
       "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "status": "success",
-      "item_count": 54,
-      "fetched_at": "2026-12-30T22:26:10.078410+00:00",
+      "item_count": 70,
+      "fetched_at": "2026-12-31T03:01:13.172443+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -29,31 +29,31 @@
       "source_url": "https://t.me/s/fabrizioromanotg",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-30T22:26:10.626771+00:00",
+      "fetched_at": "2026-12-31T03:01:13.840497+00:00",
       "route": "telegram-public-preview",
       "route_errors": []
     },
     {
       "source_url": "https://www.espn.com/espn/rss/nba/news",
       "status": "success",
-      "item_count": 21,
-      "fetched_at": "2026-12-30T22:26:09.759501+00:00",
-      "route": "rss",
+      "item_count": 6,
+      "fetched_at": "2026-12-31T03:01:13.227385+00:00",
+      "route": "espn-public-api",
       "route_errors": []
     },
     {
       "source_url": "https://www.espn.com/espn/rss/news",
       "status": "success",
-      "item_count": 44,
-      "fetched_at": "2026-12-30T22:26:09.764386+00:00",
-      "route": "rss",
+      "item_count": 18,
+      "fetched_at": "2026-12-31T03:01:13.411812+00:00",
+      "route": "espn-public-api",
       "route_errors": []
     },
     {
       "source_url": "https://www.ftchinese.com/rss/feed",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-30T22:26:11.093918+00:00",
+      "fetched_at": "2026-12-31T03:01:14.110165+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -61,7 +61,7 @@
       "source_url": "https://www.theguardian.com/business/rss",
       "status": "success",
       "item_count": 19,
-      "fetched_at": "2026-12-30T22:26:11.172539+00:00",
+      "fetched_at": "2026-12-31T03:01:14.176047+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -69,7 +69,7 @@
       "source_url": "https://www.theguardian.com/football/premierleague/rss",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-30T22:26:09.809773+00:00",
+      "fetched_at": "2026-12-31T03:01:13.401532+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -77,7 +77,7 @@
       "source_url": "https://www.theguardian.com/football/realmadrid/rss",
       "status": "success",
       "item_count": 20,
-      "fetched_at": "2026-12-30T22:26:10.002065+00:00",
+      "fetched_at": "2026-12-31T03:01:13.376266+00:00",
       "route": "rss",
       "route_errors": []
     },
@@ -85,7 +85,7 @@
       "source_url": "https://www.theguardian.com/world/rss",
       "status": "success",
       "item_count": 45,
-      "fetched_at": "2026-12-30T22:26:11.500534+00:00",
+      "fetched_at": "2026-12-31T03:01:14.260957+00:00",
       "route": "rss",
       "route_errors": []
     },
